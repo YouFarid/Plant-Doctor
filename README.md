@@ -73,3 +73,5 @@ Reliable automatic irrigation in tests
 Lower hardware cost compared to commercial systems
 
 Built as a machine learning + embedded systems project focused on smart agriculture and real-world impact.
+
+Due to a loss of my hardrive in early 2023 and lack of hindsight to use github for archiving at the time the source code is lost but the portfolio, and poster for the project presentation and evaluation by local university professors in Egypt are included.
